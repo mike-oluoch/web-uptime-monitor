@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 20:47:07 UTC+3",
+  "last_updated": "2026-11-29 02:34:16 UTC+3",
   "runner": "GitHub Actions (ubuntu-latest)",
   "sites": [
     {
@@ -7,7 +7,7 @@
       "url": "https://github.com",
       "online": true,
       "status_code": 200,
-      "latency_ms": 89
+      "latency_ms": 81
     },
     {
       "name": "Wikipedia",
@@ -21,21 +21,21 @@
       "url": "https://www.usiu.ac.ke/",
       "online": true,
       "status_code": 200,
-      "latency_ms": 2259
+      "latency_ms": 2625
     },
     {
       "name": "Cloudflare",
       "url": "https://www.cloudflare.com",
       "online": true,
       "status_code": 200,
-      "latency_ms": 105
+      "latency_ms": 66
     },
     {
       "name": "Python.org",
       "url": "https://www.python.org",
       "online": true,
       "status_code": 200,
-      "latency_ms": 65
+      "latency_ms": 57
     }
   ]
 }
